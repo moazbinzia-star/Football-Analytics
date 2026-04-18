@@ -1,0 +1,11 @@
+metric,ideal_min,ideal_max
+wins,15,38
+goals_scored,50,100
+goals_conceded,0,30
+points,60,100
+win_rate,50,100
+draw_rate,0,30
+loss_rate,0,20
+goals_per_game,1.5,3.5
+clean_sheets,10,25
+goal_difference,20,70
